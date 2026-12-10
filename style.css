@@ -92,6 +92,7 @@ table.legal tr:last-child th, table.legal tr:last-child td { border-bottom: none
   color: var(--white); box-shadow: 0 10px 24px rgba(18,48,79,.25);
   background: linear-gradient(160deg, #12304f 0%, #1c4a73 55%, #0f7c74 100%);
 }
+.cover.v3 { background: linear-gradient(160deg, #6e1530 0%, #8e1b3a 55%, #c9707f 100%); }
 .cover.v2 { background: linear-gradient(160deg, #3a1f4f 0%, #5a2f6e 55%, #0f7c74 100%); }
 .cover .c-top { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; opacity: .85; }
 .cover .c-title { font-family: Georgia, serif; font-size: 17px; line-height: 1.25; font-weight: 700; }
